@@ -24,3 +24,7 @@ https://1drv.ms/x/c/a16ee0d3f24b79dd/IQB09vw6PqdrSp1u4cysu7wtAWq3GaXQKvl2rY6g4rx
 Volume by Order Status **Preferred Payment Method:** **[Top Payment Method]** was the most popular choice among customers with **[X] orders ([X]%)**, followed by **[Second Payment Method]** at **[X] orders ([X]%)**.
 * **Order Fulfillment Overview:** Across all `1,200` orders, **[X] ([X]%)** were **Delivered**, **[X] ([X]%)** were **Shipped/Pending**, and **[X] ([X]%)** were **Cancelled/Returned**.
 * **Cross-Tab Observation:** *(Add 1 takeaway from the grid—for example, "Order statuses were evenly distributed across all payment methods, with no single payment option showing unusually high cancellation rates.")
+
+# 4. Outlier Detection
+* Using a **Box and Whisker plot** on `TotalPrice`, **1 high-value statistical outlier** was detected just above the upper whisker threshold (~`$3,600`).
+* Overall, `99.9%` of transactions fell within normal statistical bounds, indicating consistent customer purchasing behavior with minimal extreme anomalies.
